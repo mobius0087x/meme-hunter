@@ -2,61 +2,131 @@
  "version": 1,
  "rules_version": "2026-09-07-disjoint-v2",
  "chain": "robinhood",
- "generated_at": 1798388742,
+ "generated_at": 1798404663,
  "cycle": {
-  "pools": 39,
-  "actionable": 4,
-  "alerted": 4,
-  "filtered": 24,
+  "pools": 43,
+  "actionable": 3,
+  "alerted": 3,
+  "filtered": 30,
   "rug_filtered": 0,
-  "source_errors": 7
+  "source_errors": 9
  },
  "board": [
   {
-   "ts": 1798388742,
+   "ts": 1798404663,
+   "tier": "WATCH",
+   "stage": "FRESH",
+   "score": 56.2,
+   "symbol": "CHNKST",
+   "name": "Chonk Street",
+   "pool": "0xa885f8de7ad68a02b56ed9d5925f518f3b2084eeb0d5158e3ca73c91d0a8f8a8",
+   "token": "0x0ca4d78b4038b0511c84aaf25a05840d5eec0946",
+   "dex": "uniswap-v4-robinhood",
+   "quote": "WETH",
+   "quote_address": "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+   "quote_identity_verified": false,
+   "pool_kind": "singleton_pool_id",
+   "observed_at": "2026-12-27T20:50:23.527920+00:00",
+   "discovery_sources": [
+    "trending"
+   ],
+   "segment": "new_pool",
+   "token_age_min": null,
+   "vol_m5_usd": 25422.9296721004,
+   "capacity_proxy_usd": 50.8458593442008,
+   "capacity_basis": "trailing_5m_average_volume_not_executable_quote",
+   "score_parts": {
+    "turnover": 30.0,
+    "buy_pressure": 1.8835192069392814,
+    "buyers": 15.0,
+    "acceleration": 0.0,
+    "price": 2.34525,
+    "narrative": 0.0,
+    "freshness": 7.0
+   },
+   "liquidity_usd": 77169.89,
+   "fdv_usd": 148466.64,
+   "vol_h1_usd": 620940.35,
+   "price_usd": 1.48261488991761e-06,
+   "price_change_h1": 46.91,
+   "age_min": 71.3,
+   "buys_h1": 883,
+   "sells_h1": 730,
+   "buyers_h1": 789,
+   "signals": [
+    "turnover 8.0x liq/1h",
+    "789 unique buyers/1h",
+    "+47%/1h uptrend"
+   ],
+   "warnings": [
+    "pool custody/holder checks unsupported — risk unverified",
+    "capacity proxy $51/min < $100 size (5m average, no fill guarantee)"
+   ],
+   "forensic": {
+    "stage": "FRESH",
+    "graduation_score": 26.1,
+    "depth_usd": 77169.89,
+    "material_pools": 1,
+    "used_as_quote": false,
+    "top_holder_pct": null,
+    "rug_scanned": false,
+    "rug_flags": [],
+    "risk_status": "unsupported_pool_identity",
+    "depth_basis": "aggregate_pool_tvl_not_executable_depth",
+    "stage_basis": "market_maturity_heuristic_not_protocol_graduation"
+   },
+   "transition": null,
+   "links": {
+    "dexscreener": "https://dexscreener.com/robinhood/0xa885f8de7ad68a02b56ed9d5925f518f3b2084eeb0d5158e3ca73c91d0a8f8a8",
+    "geckoterminal": "https://www.geckoterminal.com/robinhood/pools/0xa885f8de7ad68a02b56ed9d5925f518f3b2084eeb0d5158e3ca73c91d0a8f8a8",
+    "uniswap": "https://app.uniswap.org/swap?outputCurrency=0x0ca4d78b4038b0511c84aaf25a05840d5eec0946&chain=robinhood"
+   }
+  },
+  {
+   "ts": 1798404663,
    "tier": "WATCH",
    "stage": "GRADUATED",
-   "score": 56.0,
-   "symbol": "CASHCAT",
-   "name": "Cash Cat",
-   "pool": "0x92485a754e9800a3df22247ac125eb7eb65d7818e4e5daceadb522a0b5e6a9b2",
-   "token": "0x77d5e549c1cd976f976062b48ab8cf5dd4bc27ff",
+   "score": 52.0,
+   "symbol": "ORBIO",
+   "name": "Orbio.so",
+   "pool": "0xbb007c62d19c3a5efb278c1126f8fe249d16f06000d6cdd680e23dc9c6f8a88f",
+   "token": "0x9b5d63153eb89914737355dbfcd6e9198f08c552",
    "dex": "uniswap-v4-robinhood",
    "quote": "USDG",
    "quote_address": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
    "quote_identity_verified": false,
    "pool_kind": "singleton_pool_id",
-   "observed_at": "2026-12-27T16:24:59.846575+00:00",
+   "observed_at": "2026-12-27T20:50:21.202828+00:00",
    "discovery_sources": [
     "new"
    ],
    "segment": "new_pool",
    "token_age_min": null,
-   "vol_m5_usd": 3.2186180439,
-   "capacity_proxy_usd": 0.006437236087800001,
+   "vol_m5_usd": 0.0,
+   "capacity_proxy_usd": 0.0,
    "capacity_basis": "trailing_5m_average_volume_not_executable_quote",
    "score_parts": {
     "turnover": 30.0,
     "buy_pressure": 0.0,
-    "buyers": 11,
+    "buyers": 15.0,
     "acceleration": 0.0,
-    "price": -0.008,
-    "narrative": 8.0,
+    "price": 0.00030000000000000003,
+    "narrative": 0.0,
     "freshness": 7.0
    },
-   "liquidity_usd": 14774561.04,
-   "fdv_usd": 49281299.42,
-   "vol_h1_usd": 53116959.71,
-   "price_usd": 0.0492812994245223,
-   "price_change_h1": -0.04,
-   "age_min": 15.6,
-   "buys_h1": 11,
-   "sells_h1": 11,
-   "buyers_h1": 11,
+   "liquidity_usd": 4274618.26,
+   "fdv_usd": 13569348.98,
+   "vol_h1_usd": 53706805.01,
+   "price_usd": 0.014283525244407,
+   "price_change_h1": 0.01,
+   "age_min": 40.0,
+   "buys_h1": 19,
+   "sells_h1": 18,
+   "buyers_h1": 16,
    "signals": [
-    "deep liquidity $14,774,561 across 1 pools",
-    "turnover 3.6x liq/1h",
-    "on-meta name"
+    "deep liquidity $4,274,618 across 1 pools",
+    "turnover 12.6x liq/1h",
+    "16 unique buyers/1h"
    ],
    "warnings": [
     "pool custody/holder checks unsupported — risk unverified",
@@ -64,8 +134,8 @@
    ],
    "forensic": {
     "stage": "GRADUATED",
-    "graduation_score": 44.8,
-    "depth_usd": 14774561.04,
+    "graduation_score": 38.2,
+    "depth_usd": 4274618.26,
     "material_pools": 1,
     "used_as_quote": false,
     "top_holder_pct": null,
@@ -77,205 +147,137 @@
    },
    "transition": null,
    "links": {
-    "dexscreener": "https://dexscreener.com/robinhood/0x92485a754e9800a3df22247ac125eb7eb65d7818e4e5daceadb522a0b5e6a9b2",
-    "geckoterminal": "https://www.geckoterminal.com/robinhood/pools/0x92485a754e9800a3df22247ac125eb7eb65d7818e4e5daceadb522a0b5e6a9b2",
-    "uniswap": "https://app.uniswap.org/swap?outputCurrency=0x77d5e549c1cd976f976062b48ab8cf5dd4bc27ff&chain=robinhood"
+    "dexscreener": "https://dexscreener.com/robinhood/0xbb007c62d19c3a5efb278c1126f8fe249d16f06000d6cdd680e23dc9c6f8a88f",
+    "geckoterminal": "https://www.geckoterminal.com/robinhood/pools/0xbb007c62d19c3a5efb278c1126f8fe249d16f06000d6cdd680e23dc9c6f8a88f",
+    "uniswap": "https://app.uniswap.org/swap?outputCurrency=0x9b5d63153eb89914737355dbfcd6e9198f08c552&chain=robinhood"
    }
   },
   {
-   "ts": 1798388742,
+   "ts": 1798404663,
    "tier": "WATCH",
    "stage": "FRESH",
-   "score": 49.1,
-   "symbol": "Hedwig",
-   "name": "Baby Hedwig",
-   "pool": "0x9ca09593cd82c036a2664d9288b98b33e9b86a9d34948338fd35052ffb31c9cb",
-   "token": "0x78683e980a0515306328a9cf63e7cbe1c50df744",
-   "dex": "uniswap-v4-robinhood",
+   "score": 43.7,
+   "symbol": "FLIQ",
+   "name": "FLIQGG",
+   "pool": "0x5fc5e149a7d8da2af7dde485e0f43c25c62e244e0a8d4607c31d9fb159428ebc",
+   "token": "0x59ed3182acf68cc17ebb467a304955e865c4aa6a",
+   "dex": "pons-v3",
    "quote": "WETH",
-   "quote_address": "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+   "quote_address": "0x0000000000000000000000000000000000000000",
    "quote_identity_verified": false,
    "pool_kind": "singleton_pool_id",
-   "observed_at": "2026-12-27T16:24:59.846602+00:00",
-   "discovery_sources": [
-    "new",
-    "trending"
-   ],
-   "segment": "new_pool",
-   "token_age_min": null,
-   "vol_m5_usd": 44449.1427749751,
-   "capacity_proxy_usd": 88.8982855499502,
-   "capacity_basis": "trailing_5m_average_volume_not_executable_quote",
-   "score_parts": {
-    "turnover": 29.59713439665842,
-    "buy_pressure": 5.543478260869565,
-    "buyers": 15.0,
-    "acceleration": 0.0,
-    "price": -8.0,
-    "narrative": 0.0,
-    "freshness": 7.0
-   },
-   "liquidity_usd": 72112.31,
-   "fdv_usd": 137623.97,
-   "vol_h1_usd": 142287.86,
-   "price_usd": 1.41659954249983e-06,
-   "price_change_h1": 858.23,
-   "age_min": 15.7,
-   "buys_h1": 235,
-   "sells_h1": 132,
-   "buyers_h1": 222,
-   "signals": [
-    "turnover 2.0x liq/1h",
-    "222 unique buyers/1h"
-   ],
-   "warnings": [
-    "pool custody/holder checks unsupported — risk unverified",
-    "capacity proxy $89/min < $100 size (5m average, no fill guarantee)",
-    "already +858%/1h — late entry"
-   ],
-   "forensic": {
-    "stage": "FRESH",
-    "graduation_score": 20.1,
-    "depth_usd": 72112.31,
-    "material_pools": 1,
-    "used_as_quote": false,
-    "top_holder_pct": null,
-    "rug_scanned": false,
-    "rug_flags": [],
-    "risk_status": "unsupported_pool_identity",
-    "depth_basis": "aggregate_pool_tvl_not_executable_depth",
-    "stage_basis": "market_maturity_heuristic_not_protocol_graduation"
-   },
-   "transition": null,
-   "links": {
-    "dexscreener": "https://dexscreener.com/robinhood/0x9ca09593cd82c036a2664d9288b98b33e9b86a9d34948338fd35052ffb31c9cb",
-    "geckoterminal": "https://www.geckoterminal.com/robinhood/pools/0x9ca09593cd82c036a2664d9288b98b33e9b86a9d34948338fd35052ffb31c9cb",
-    "uniswap": "https://app.uniswap.org/swap?outputCurrency=0x78683e980a0515306328a9cf63e7cbe1c50df744&chain=robinhood"
-   }
-  },
-  {
-   "ts": 1798388742,
-   "tier": "WATCH",
-   "stage": "FRESH",
-   "score": 44.2,
-   "symbol": "PEPE",
-   "name": "Pepe++",
-   "pool": "0x9a1d20fb42cf370afb80c8cd22341d630b78110a",
-   "token": "0xeed5c19cf3fc0ab4de20019d500bf2ec47ab59f7",
-   "dex": "uniswap-v2-robinhood",
-   "quote": "WETH",
-   "quote_address": "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
-   "quote_identity_verified": false,
-   "pool_kind": "pool_contract",
-   "observed_at": "2026-12-27T16:24:59.846247+00:00",
+   "observed_at": "2026-12-27T20:50:21.202694+00:00",
    "discovery_sources": [
     "new"
    ],
    "segment": "new_pool",
    "token_age_min": null,
-   "vol_m5_usd": 1481.31321,
-   "capacity_proxy_usd": 2.9626264200000003,
+   "vol_m5_usd": 918.2143015326,
+   "capacity_proxy_usd": 1.8364286030652,
    "capacity_basis": "trailing_5m_average_volume_not_executable_quote",
    "score_parts": {
-    "turnover": 0.2874601066405583,
-    "buy_pressure": 17.5,
-    "buyers": 11,
-    "acceleration": 0.0,
-    "price": 0.38765,
-    "narrative": 8.0,
+    "turnover": 8.170544252755118,
+    "buy_pressure": 7.428571428571429,
+    "buyers": 15.0,
+    "acceleration": 0.936193658208575,
+    "price": 5.13375,
+    "narrative": 0.0,
     "freshness": 7.0
    },
-   "liquidity_usd": 99985.25,
-   "fdv_usd": 51977.91,
-   "vol_h1_usd": 1916.12,
-   "price_usd": 6.66383428603779e-06,
-   "price_change_h1": 7.75,
-   "age_min": 6.4,
-   "buys_h1": 15,
-   "sells_h1": 0,
-   "buyers_h1": 11,
+   "liquidity_usd": 5293.66,
+   "fdv_usd": 5668.12,
+   "vol_h1_usd": 2883.47,
+   "price_usd": 5.66811767626174e-06,
+   "price_change_h1": 102.67,
+   "age_min": 16.7,
+   "buys_h1": 24,
+   "sells_h1": 10,
+   "buyers_h1": 18,
    "signals": [
-    "94% buys (15/15)",
-    "on-meta name"
+    "69% buys (24/34)",
+    "18 unique buyers/1h",
+    "+103%/1h uptrend"
    ],
    "warnings": [
-    "capacity proxy $3/min < $100 size (5m average, no fill guarantee)"
+    "pool custody/holder checks unsupported — risk unverified",
+    "capacity proxy $2/min < $100 size (5m average, no fill guarantee)"
    ],
    "forensic": {
     "stage": "FRESH",
-    "graduation_score": 17.7,
-    "depth_usd": 99985.25,
-    "material_pools": 1,
+    "graduation_score": 1.9,
+    "depth_usd": 5293.66,
+    "material_pools": 0,
     "used_as_quote": false,
-    "top_holder_pct": 0.72,
-    "rug_scanned": true,
+    "top_holder_pct": null,
+    "rug_scanned": false,
     "rug_flags": [],
-    "risk_status": "holder_heuristics_only",
+    "risk_status": "unsupported_pool_identity",
     "depth_basis": "aggregate_pool_tvl_not_executable_depth",
     "stage_basis": "market_maturity_heuristic_not_protocol_graduation"
    },
    "transition": null,
    "links": {
-    "dexscreener": "https://dexscreener.com/robinhood/0x9a1d20fb42cf370afb80c8cd22341d630b78110a",
-    "geckoterminal": "https://www.geckoterminal.com/robinhood/pools/0x9a1d20fb42cf370afb80c8cd22341d630b78110a",
-    "uniswap": "https://app.uniswap.org/swap?outputCurrency=0xeed5c19cf3fc0ab4de20019d500bf2ec47ab59f7&chain=robinhood"
+    "dexscreener": "https://dexscreener.com/robinhood/0x5fc5e149a7d8da2af7dde485e0f43c25c62e244e0a8d4607c31d9fb159428ebc",
+    "geckoterminal": "https://www.geckoterminal.com/robinhood/pools/0x5fc5e149a7d8da2af7dde485e0f43c25c62e244e0a8d4607c31d9fb159428ebc",
+    "uniswap": "https://app.uniswap.org/swap?outputCurrency=0x59ed3182acf68cc17ebb467a304955e865c4aa6a&chain=robinhood"
    }
-  },
+  }
+ ],
+ "alerts": [
   {
-   "ts": 1798388742,
+   "ts": 1798404663,
    "tier": "WATCH",
    "stage": "FRESH",
-   "score": 43.8,
-   "symbol": "clark",
-   "name": "clark",
-   "pool": "0xdc50c8d9b4bda72ddff89d71e57f0cbe814ddb2f7a3eeb2be2591575d1c3fe33",
-   "token": "0xb64a8e941ff1bb9071f01b24f66595a89763b036",
+   "score": 56.2,
+   "symbol": "CHNKST",
+   "name": "Chonk Street",
+   "pool": "0xa885f8de7ad68a02b56ed9d5925f518f3b2084eeb0d5158e3ca73c91d0a8f8a8",
+   "token": "0x0ca4d78b4038b0511c84aaf25a05840d5eec0946",
    "dex": "uniswap-v4-robinhood",
    "quote": "WETH",
-   "quote_address": "0x0000000000000000000000000000000000000000",
+   "quote_address": "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
    "quote_identity_verified": false,
    "pool_kind": "singleton_pool_id",
-   "observed_at": "2026-12-27T16:24:59.846660+00:00",
+   "observed_at": "2026-12-27T20:50:23.527920+00:00",
    "discovery_sources": [
-    "new",
     "trending"
    ],
    "segment": "new_pool",
    "token_age_min": null,
-   "vol_m5_usd": 18767.2748360484,
-   "capacity_proxy_usd": 37.5345496720968,
+   "vol_m5_usd": 25422.9296721004,
+   "capacity_proxy_usd": 50.8458593442008,
    "capacity_basis": "trailing_5m_average_volume_not_executable_quote",
    "score_parts": {
-    "turnover": 16.385455343911595,
-    "buy_pressure": 3.8006230529594998,
+    "turnover": 30.0,
+    "buy_pressure": 1.8835192069392814,
     "buyers": 15.0,
     "acceleration": 0.0,
-    "price": 1.63735,
+    "price": 2.34525,
     "narrative": 0.0,
     "freshness": 7.0
    },
-   "liquidity_usd": 104475.3,
-   "fdv_usd": 106227.13,
-   "vol_h1_usd": 114125.03,
-   "price_usd": 0.000106227128076966,
-   "price_change_h1": 32.75,
-   "age_min": 17.8,
-   "buys_h1": 191,
-   "sells_h1": 129,
-   "buyers_h1": 161,
+   "liquidity_usd": 77169.89,
+   "fdv_usd": 148466.64,
+   "vol_h1_usd": 620940.35,
+   "price_usd": 1.48261488991761e-06,
+   "price_change_h1": 46.91,
+   "age_min": 71.3,
+   "buys_h1": 883,
+   "sells_h1": 730,
+   "buyers_h1": 789,
    "signals": [
-    "turnover 1.1x liq/1h",
-    "161 unique buyers/1h",
-    "+33%/1h uptrend"
+    "turnover 8.0x liq/1h",
+    "789 unique buyers/1h",
+    "+47%/1h uptrend"
    ],
    "warnings": [
     "pool custody/holder checks unsupported — risk unverified",
-    "capacity proxy $38/min < $100 size (5m average, no fill guarantee)"
+    "capacity proxy $51/min < $100 size (5m average, no fill guarantee)"
    ],
    "forensic": {
     "stage": "FRESH",
-    "graduation_score": 20.9,
-    "depth_usd": 104475.3,
+    "graduation_score": 26.1,
+    "depth_usd": 77169.89,
     "material_pools": 1,
     "used_as_quote": false,
     "top_holder_pct": null,
@@ -287,13 +289,151 @@
    },
    "transition": null,
    "links": {
-    "dexscreener": "https://dexscreener.com/robinhood/0xdc50c8d9b4bda72ddff89d71e57f0cbe814ddb2f7a3eeb2be2591575d1c3fe33",
-    "geckoterminal": "https://www.geckoterminal.com/robinhood/pools/0xdc50c8d9b4bda72ddff89d71e57f0cbe814ddb2f7a3eeb2be2591575d1c3fe33",
-    "uniswap": "https://app.uniswap.org/swap?outputCurrency=0xb64a8e941ff1bb9071f01b24f66595a89763b036&chain=robinhood"
+    "dexscreener": "https://dexscreener.com/robinhood/0xa885f8de7ad68a02b56ed9d5925f518f3b2084eeb0d5158e3ca73c91d0a8f8a8",
+    "geckoterminal": "https://www.geckoterminal.com/robinhood/pools/0xa885f8de7ad68a02b56ed9d5925f518f3b2084eeb0d5158e3ca73c91d0a8f8a8",
+    "uniswap": "https://app.uniswap.org/swap?outputCurrency=0x0ca4d78b4038b0511c84aaf25a05840d5eec0946&chain=robinhood"
    }
-  }
- ],
- "alerts": [
+  },
+  {
+   "ts": 1798404663,
+   "tier": "WATCH",
+   "stage": "GRADUATED",
+   "score": 52.0,
+   "symbol": "ORBIO",
+   "name": "Orbio.so",
+   "pool": "0xbb007c62d19c3a5efb278c1126f8fe249d16f06000d6cdd680e23dc9c6f8a88f",
+   "token": "0x9b5d63153eb89914737355dbfcd6e9198f08c552",
+   "dex": "uniswap-v4-robinhood",
+   "quote": "USDG",
+   "quote_address": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "quote_identity_verified": false,
+   "pool_kind": "singleton_pool_id",
+   "observed_at": "2026-12-27T20:50:21.202828+00:00",
+   "discovery_sources": [
+    "new"
+   ],
+   "segment": "new_pool",
+   "token_age_min": null,
+   "vol_m5_usd": 0.0,
+   "capacity_proxy_usd": 0.0,
+   "capacity_basis": "trailing_5m_average_volume_not_executable_quote",
+   "score_parts": {
+    "turnover": 30.0,
+    "buy_pressure": 0.0,
+    "buyers": 15.0,
+    "acceleration": 0.0,
+    "price": 0.00030000000000000003,
+    "narrative": 0.0,
+    "freshness": 7.0
+   },
+   "liquidity_usd": 4274618.26,
+   "fdv_usd": 13569348.98,
+   "vol_h1_usd": 53706805.01,
+   "price_usd": 0.014283525244407,
+   "price_change_h1": 0.01,
+   "age_min": 40.0,
+   "buys_h1": 19,
+   "sells_h1": 18,
+   "buyers_h1": 16,
+   "signals": [
+    "deep liquidity $4,274,618 across 1 pools",
+    "turnover 12.6x liq/1h",
+    "16 unique buyers/1h"
+   ],
+   "warnings": [
+    "pool custody/holder checks unsupported — risk unverified",
+    "capacity proxy $0/min < $100 size (5m average, no fill guarantee)"
+   ],
+   "forensic": {
+    "stage": "GRADUATED",
+    "graduation_score": 38.2,
+    "depth_usd": 4274618.26,
+    "material_pools": 1,
+    "used_as_quote": false,
+    "top_holder_pct": null,
+    "rug_scanned": false,
+    "rug_flags": [],
+    "risk_status": "unsupported_pool_identity",
+    "depth_basis": "aggregate_pool_tvl_not_executable_depth",
+    "stage_basis": "market_maturity_heuristic_not_protocol_graduation"
+   },
+   "transition": null,
+   "links": {
+    "dexscreener": "https://dexscreener.com/robinhood/0xbb007c62d19c3a5efb278c1126f8fe249d16f06000d6cdd680e23dc9c6f8a88f",
+    "geckoterminal": "https://www.geckoterminal.com/robinhood/pools/0xbb007c62d19c3a5efb278c1126f8fe249d16f06000d6cdd680e23dc9c6f8a88f",
+    "uniswap": "https://app.uniswap.org/swap?outputCurrency=0x9b5d63153eb89914737355dbfcd6e9198f08c552&chain=robinhood"
+   }
+  },
+  {
+   "ts": 1798404663,
+   "tier": "WATCH",
+   "stage": "FRESH",
+   "score": 43.7,
+   "symbol": "FLIQ",
+   "name": "FLIQGG",
+   "pool": "0x5fc5e149a7d8da2af7dde485e0f43c25c62e244e0a8d4607c31d9fb159428ebc",
+   "token": "0x59ed3182acf68cc17ebb467a304955e865c4aa6a",
+   "dex": "pons-v3",
+   "quote": "WETH",
+   "quote_address": "0x0000000000000000000000000000000000000000",
+   "quote_identity_verified": false,
+   "pool_kind": "singleton_pool_id",
+   "observed_at": "2026-12-27T20:50:21.202694+00:00",
+   "discovery_sources": [
+    "new"
+   ],
+   "segment": "new_pool",
+   "token_age_min": null,
+   "vol_m5_usd": 918.2143015326,
+   "capacity_proxy_usd": 1.8364286030652,
+   "capacity_basis": "trailing_5m_average_volume_not_executable_quote",
+   "score_parts": {
+    "turnover": 8.170544252755118,
+    "buy_pressure": 7.428571428571429,
+    "buyers": 15.0,
+    "acceleration": 0.936193658208575,
+    "price": 5.13375,
+    "narrative": 0.0,
+    "freshness": 7.0
+   },
+   "liquidity_usd": 5293.66,
+   "fdv_usd": 5668.12,
+   "vol_h1_usd": 2883.47,
+   "price_usd": 5.66811767626174e-06,
+   "price_change_h1": 102.67,
+   "age_min": 16.7,
+   "buys_h1": 24,
+   "sells_h1": 10,
+   "buyers_h1": 18,
+   "signals": [
+    "69% buys (24/34)",
+    "18 unique buyers/1h",
+    "+103%/1h uptrend"
+   ],
+   "warnings": [
+    "pool custody/holder checks unsupported — risk unverified",
+    "capacity proxy $2/min < $100 size (5m average, no fill guarantee)"
+   ],
+   "forensic": {
+    "stage": "FRESH",
+    "graduation_score": 1.9,
+    "depth_usd": 5293.66,
+    "material_pools": 0,
+    "used_as_quote": false,
+    "top_holder_pct": null,
+    "rug_scanned": false,
+    "rug_flags": [],
+    "risk_status": "unsupported_pool_identity",
+    "depth_basis": "aggregate_pool_tvl_not_executable_depth",
+    "stage_basis": "market_maturity_heuristic_not_protocol_graduation"
+   },
+   "transition": null,
+   "links": {
+    "dexscreener": "https://dexscreener.com/robinhood/0x5fc5e149a7d8da2af7dde485e0f43c25c62e244e0a8d4607c31d9fb159428ebc",
+    "geckoterminal": "https://www.geckoterminal.com/robinhood/pools/0x5fc5e149a7d8da2af7dde485e0f43c25c62e244e0a8d4607c31d9fb159428ebc",
+    "uniswap": "https://app.uniswap.org/swap?outputCurrency=0x59ed3182acf68cc17ebb467a304955e865c4aa6a&chain=robinhood"
+   }
+  },
   {
    "ts": 1798388742,
    "tier": "WATCH",
@@ -7098,132 +7238,60 @@
     "geckoterminal": "https://www.geckoterminal.com/robinhood/pools/0xb8dc4075602f850c919b243cf4995beaa64d1d50",
     "uniswap": "https://app.uniswap.org/swap?outputCurrency=0x4128984cb968be2f8864f5b44221b960659bae9e&chain=robinhood"
    }
-  },
+  }
+ ],
+ "transitions": [
   {
-   "ts": 1797641151,
-   "tier": "WATCH",
+   "ts": 1798404663,
+   "tier": "ignore",
    "stage": "FRESH",
-   "score": 44.8,
-   "symbol": "OMEGA",
-   "name": "Omega",
-   "pool": "0x5c399db28485cf4c3073590751a8f9193eb21d0bb4b8b8ebc1850b6d89491454",
-   "token": "0x38e691480beeec85fd9d37e227f9399fd9f6643e",
+   "score": 0.0,
+   "symbol": "QFOX",
+   "name": "Quant Fox",
+   "pool": "0x6f66b170b512e3b05c3ba62929ddc2ccf94b9626d5889ae34ebebe9e0ce35867",
+   "token": "0xf695599fbeeb00d9baaeb0c3a71866749716488f",
    "dex": "uniswap-v4-robinhood",
    "quote": "WETH",
-   "quote_address": "0x0000000000000000000000000000000000000000",
+   "quote_address": "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
    "quote_identity_verified": false,
    "pool_kind": "singleton_pool_id",
-   "observed_at": "2026-12-19T00:44:44.398628+00:00",
+   "observed_at": "2026-12-27T20:50:28.563186+00:00",
    "discovery_sources": [
-    "new"
+    "tracked"
    ],
-   "segment": "new_pool",
+   "segment": "active_or_tracked",
    "token_age_min": null,
-   "vol_m5_usd": 12161.7275682243,
-   "capacity_proxy_usd": 24.3234551364486,
+   "vol_m5_usd": 0.0,
+   "capacity_proxy_usd": 0.0,
    "capacity_basis": "trailing_5m_average_volume_not_executable_quote",
    "score_parts": {
-    "turnover": 11.4786647008915,
-    "buy_pressure": 5.092250922509227,
-    "buyers": 15.0,
+    "turnover": 0.0,
+    "buy_pressure": 0.0,
+    "buyers": 0,
     "acceleration": 0.0,
-    "price": 6.1963,
-    "narrative": 0.0,
-    "freshness": 7.0
-   },
-   "liquidity_usd": 146915.18,
-   "fdv_usd": 170461.49,
-   "vol_h1_usd": 112426.01,
-   "price_usd": 0.000170461492634574,
-   "price_change_h1": 123.93,
-   "age_min": 31.6,
-   "buys_h1": 170,
-   "sells_h1": 100,
-   "buyers_h1": 83,
-   "signals": [
-    "83 unique buyers/1h",
-    "+124%/1h uptrend"
-   ],
-   "warnings": [
-    "pool custody/holder checks unsupported — risk unverified",
-    "capacity proxy $24/min < $100 size (5m average, no fill guarantee)"
-   ],
-   "forensic": {
-    "stage": "FRESH",
-    "graduation_score": 21.2,
-    "depth_usd": 146915.18,
-    "material_pools": 1,
-    "used_as_quote": false,
-    "top_holder_pct": null,
-    "rug_scanned": false,
-    "rug_flags": [],
-    "risk_status": "unsupported_pool_identity",
-    "depth_basis": "aggregate_pool_tvl_not_executable_depth",
-    "stage_basis": "market_maturity_heuristic_not_protocol_graduation"
-   },
-   "transition": null,
-   "links": {
-    "dexscreener": "https://dexscreener.com/robinhood/0x5c399db28485cf4c3073590751a8f9193eb21d0bb4b8b8ebc1850b6d89491454",
-    "geckoterminal": "https://www.geckoterminal.com/robinhood/pools/0x5c399db28485cf4c3073590751a8f9193eb21d0bb4b8b8ebc1850b6d89491454",
-    "uniswap": "https://app.uniswap.org/swap?outputCurrency=0x38e691480beeec85fd9d37e227f9399fd9f6643e&chain=robinhood"
-   }
-  },
-  {
-   "ts": 1797628534,
-   "tier": "WATCH",
-   "stage": "FRESH",
-   "score": 57.9,
-   "symbol": "WALTER",
-   "name": "WALTER",
-   "pool": "0x9a2e4673810ef313bd89fb0f3ac23c38e88460bfa0b84454b5a79e0662a37d8b",
-   "token": "0x04f02bd7fd301423aa0749060c8d1dde1d13c7ee",
-   "dex": "uniswap-v4-robinhood",
-   "quote": "WETH",
-   "quote_address": "0x0000000000000000000000000000000000000000",
-   "quote_identity_verified": false,
-   "pool_kind": "singleton_pool_id",
-   "observed_at": "2026-12-18T21:14:49.091343+00:00",
-   "discovery_sources": [
-    "trending"
-   ],
-   "segment": "new_pool",
-   "token_age_min": null,
-   "vol_m5_usd": 14660.6140969551,
-   "capacity_proxy_usd": 29.3212281939102,
-   "capacity_basis": "trailing_5m_average_volume_not_executable_quote",
-   "score_parts": {
-    "turnover": 30.0,
-    "buy_pressure": 4.9532127261384895,
-    "buyers": 15.0,
-    "acceleration": 6.433279726547456,
-    "price": 1.46805,
+    "price": 0.0,
     "narrative": 0.0,
     "freshness": 0.0
    },
-   "liquidity_usd": 17215.09,
-   "fdv_usd": 55723.52,
-   "vol_h1_usd": 112794.86,
-   "price_usd": 5.864777410732e-05,
-   "price_change_h1": 29.36,
-   "age_min": 102.2,
-   "buys_h1": 1000,
-   "sells_h1": 602,
-   "buyers_h1": 81,
-   "signals": [
-    "turnover 6.6x liq/1h",
-    "81 unique buyers/1h",
-    "accelerating 1.6x vs prior non-overlapping window",
-    "+29%/1h uptrend"
-   ],
+   "liquidity_usd": 0.0,
+   "fdv_usd": 72234.79,
+   "vol_h1_usd": 0.0,
+   "price_usd": 7.22347884741772e-07,
+   "price_change_h1": 0.0,
+   "age_min": 10015.4,
+   "buys_h1": 0,
+   "sells_h1": 0,
+   "buyers_h1": 0,
+   "signals": [],
    "warnings": [
     "pool custody/holder checks unsupported — risk unverified",
-    "capacity proxy $29/min < $100 size (5m average, no fill guarantee)"
+    "capacity proxy $0/min < $100 size (5m average, no fill guarantee)"
    ],
    "forensic": {
     "stage": "FRESH",
-    "graduation_score": 9.7,
-    "depth_usd": 17215.09,
-    "material_pools": 1,
+    "graduation_score": 0.0,
+    "depth_usd": 0.0,
+    "material_pools": 0,
     "used_as_quote": false,
     "top_holder_pct": null,
     "rug_scanned": false,
@@ -7232,84 +7300,86 @@
     "depth_basis": "aggregate_pool_tvl_not_executable_depth",
     "stage_basis": "market_maturity_heuristic_not_protocol_graduation"
    },
-   "transition": null,
+   "transition": {
+    "kind": "downgrade",
+    "from": "FRESH",
+    "to": "FRESH"
+   },
    "links": {
-    "dexscreener": "https://dexscreener.com/robinhood/0x9a2e4673810ef313bd89fb0f3ac23c38e88460bfa0b84454b5a79e0662a37d8b",
-    "geckoterminal": "https://www.geckoterminal.com/robinhood/pools/0x9a2e4673810ef313bd89fb0f3ac23c38e88460bfa0b84454b5a79e0662a37d8b",
-    "uniswap": "https://app.uniswap.org/swap?outputCurrency=0x04f02bd7fd301423aa0749060c8d1dde1d13c7ee&chain=robinhood"
+    "dexscreener": "https://dexscreener.com/robinhood/0x6f66b170b512e3b05c3ba62929ddc2ccf94b9626d5889ae34ebebe9e0ce35867",
+    "geckoterminal": "https://www.geckoterminal.com/robinhood/pools/0x6f66b170b512e3b05c3ba62929ddc2ccf94b9626d5889ae34ebebe9e0ce35867",
+    "uniswap": "https://app.uniswap.org/swap?outputCurrency=0xf695599fbeeb00d9baaeb0c3a71866749716488f&chain=robinhood"
    }
   },
   {
-   "ts": 1797628534,
-   "tier": "WATCH",
+   "ts": 1798404663,
+   "tier": "ignore",
    "stage": "FRESH",
-   "score": 42.6,
-   "symbol": "MERS",
-   "name": "Mers-CoV",
-   "pool": "0xe2c8984ac1b2889b22749fc8066476a57f776980",
-   "token": "0x4449aa744bfbf2c2844871f1e94be0145a5692db",
+   "score": 0.0,
+   "symbol": "JA",
+   "name": "Jelly Accounts",
+   "pool": "0x713aa0b0e034bdce68c05ac31d851d7817ceddd8",
+   "token": "0xe6b21dacb1c45fd47f27cd723b13aad9aeb17fca",
    "dex": "uniswap-v3-robinhood",
    "quote": "WETH",
    "quote_address": "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
    "quote_identity_verified": false,
    "pool_kind": "pool_contract",
-   "observed_at": "2026-12-18T21:14:46.837982+00:00",
+   "observed_at": "2026-12-27T20:50:30.969981+00:00",
    "discovery_sources": [
-    "new"
+    "tracked"
    ],
-   "segment": "new_pool",
+   "segment": "active_or_tracked",
    "token_age_min": null,
-   "vol_m5_usd": 1466.7335483072,
-   "capacity_proxy_usd": 2.9334670966144,
+   "vol_m5_usd": 0.0,
+   "capacity_proxy_usd": 0.0,
    "capacity_basis": "trailing_5m_average_volume_not_executable_quote",
    "score_parts": {
-    "turnover": 2.9796100933546468,
-    "buy_pressure": 18.518518518518515,
-    "buyers": 15.0,
+    "turnover": 0.0,
+    "buy_pressure": 0.0,
+    "buyers": 0,
     "acceleration": 0.0,
-    "price": 3.149,
+    "price": 0.0,
     "narrative": 0.0,
-    "freshness": 3.0
+    "freshness": 0.0
    },
-   "liquidity_usd": 7383.85,
-   "fdv_usd": 8646.82,
-   "vol_h1_usd": 1466.73,
-   "price_usd": 1.12027243765917e-05,
-   "price_change_h1": 62.98,
-   "age_min": 1.3,
-   "buys_h1": 26,
+   "liquidity_usd": 14.56,
+   "fdv_usd": 21922.35,
+   "vol_h1_usd": 0.0,
+   "price_usd": 2.19223485513154e-05,
+   "price_change_h1": 0.0,
+   "age_min": 3910.0,
+   "buys_h1": 0,
    "sells_h1": 0,
-   "buyers_h1": 26,
-   "signals": [
-    "96% buys (26/26)",
-    "26 unique buyers/1h",
-    "+63%/1h uptrend"
-   ],
+   "buyers_h1": 0,
+   "signals": [],
    "warnings": [
-    "very new (1.3m) — data thin"
+    "capacity proxy $0/min < $100 size (5m average, no fill guarantee)"
    ],
    "forensic": {
     "stage": "FRESH",
-    "graduation_score": 7.2,
-    "depth_usd": 13665.94,
-    "material_pools": 1,
+    "graduation_score": 0.0,
+    "depth_usd": 14.56,
+    "material_pools": 0,
     "used_as_quote": false,
-    "top_holder_pct": 5.77,
-    "rug_scanned": true,
+    "top_holder_pct": null,
+    "rug_scanned": false,
     "rug_flags": [],
-    "risk_status": "holder_heuristics_only",
+    "risk_status": "unverified",
     "depth_basis": "aggregate_pool_tvl_not_executable_depth",
     "stage_basis": "market_maturity_heuristic_not_protocol_graduation"
    },
-   "transition": null,
+   "transition": {
+    "kind": "downgrade",
+    "from": "FRESH",
+    "to": "FRESH"
+   },
    "links": {
-    "dexscreener": "https://dexscreener.com/robinhood/0xe2c8984ac1b2889b22749fc8066476a57f776980",
-    "geckoterminal": "https://www.geckoterminal.com/robinhood/pools/0xe2c8984ac1b2889b22749fc8066476a57f776980",
-    "uniswap": "https://app.uniswap.org/swap?outputCurrency=0x4449aa744bfbf2c2844871f1e94be0145a5692db&chain=robinhood"
+    "dexscreener": "https://dexscreener.com/robinhood/0x713aa0b0e034bdce68c05ac31d851d7817ceddd8",
+    "geckoterminal": "https://www.geckoterminal.com/robinhood/pools/0x713aa0b0e034bdce68c05ac31d851d7817ceddd8",
+    "uniswap": "https://app.uniswap.org/swap?outputCurrency=0xe6b21dacb1c45fd47f27cd723b13aad9aeb17fca&chain=robinhood"
    }
-  }
- ],
- "transitions": [
+  },
   {
    "ts": 1798388742,
    "tier": "ignore",
@@ -11458,151 +11528,6 @@
     "dexscreener": "https://dexscreener.com/robinhood/0x7eb3c83de6726d5896024c15fd5d8ab4abca08b94c259cf742ab5c7932ec1e62",
     "geckoterminal": "https://www.geckoterminal.com/robinhood/pools/0x7eb3c83de6726d5896024c15fd5d8ab4abca08b94c259cf742ab5c7932ec1e62",
     "uniswap": "https://app.uniswap.org/swap?outputCurrency=0x4cbe2cc0749639fbaa36bbfe0c0fea96ca01b5f4&chain=robinhood"
-   }
-  },
-  {
-   "ts": 1797811270,
-   "tier": "ignore",
-   "stage": "GRADUATING",
-   "score": 31.8,
-   "symbol": "cbBTC",
-   "name": "Coinbase Wrapped BTC",
-   "pool": "0xf50a897ae1b4dfdac5a8d573f0d0f59c75832b7832b7e631e1192d1e64019039",
-   "token": "0xcec185eb182c47d1ba1efc84e6959e18cd620be4",
-   "dex": "uniswap-v4-robinhood",
-   "quote": "USDG",
-   "quote_address": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
-   "quote_identity_verified": false,
-   "pool_kind": "singleton_pool_id",
-   "observed_at": "2026-12-21T00:00:21.898014+00:00",
-   "discovery_sources": [
-    "trending",
-    "tracked"
-   ],
-   "segment": "active_or_tracked",
-   "token_age_min": null,
-   "vol_m5_usd": 352.8614855653,
-   "capacity_proxy_usd": 0.7057229711305999,
-   "capacity_basis": "trailing_5m_average_volume_not_executable_quote",
-   "score_parts": {
-    "turnover": 0.42178448006948516,
-    "buy_pressure": 16.363636363636363,
-    "buyers": 15.0,
-    "acceleration": 0.0,
-    "price": 0.05295,
-    "narrative": 0.0,
-    "freshness": 0.0
-   },
-   "liquidity_usd": 431733.07,
-   "fdv_usd": 2652029.32,
-   "vol_h1_usd": 12139.89,
-   "price_usd": 46412.236520041,
-   "price_change_h1": 1.06,
-   "age_min": 134148.2,
-   "buys_h1": 140,
-   "sells_h1": 13,
-   "buyers_h1": 84,
-   "signals": [
-    "building depth $431,733 (1 pools)",
-    "91% buys (140/153)",
-    "84 unique buyers/1h"
-   ],
-   "warnings": [
-    "pool custody/holder checks unsupported — risk unverified",
-    "capacity proxy $1/min < $100 size (5m average, no fill guarantee)"
-   ],
-   "forensic": {
-    "stage": "GRADUATING",
-    "graduation_score": 31.3,
-    "depth_usd": 431733.07,
-    "material_pools": 1,
-    "used_as_quote": false,
-    "top_holder_pct": null,
-    "rug_scanned": false,
-    "rug_flags": [],
-    "risk_status": "unsupported_pool_identity",
-    "depth_basis": "aggregate_pool_tvl_not_executable_depth",
-    "stage_basis": "market_maturity_heuristic_not_protocol_graduation"
-   },
-   "transition": {
-    "kind": "downgrade",
-    "from": "GRADUATED",
-    "to": "GRADUATING"
-   },
-   "links": {
-    "dexscreener": "https://dexscreener.com/robinhood/0xf50a897ae1b4dfdac5a8d573f0d0f59c75832b7832b7e631e1192d1e64019039",
-    "geckoterminal": "https://www.geckoterminal.com/robinhood/pools/0xf50a897ae1b4dfdac5a8d573f0d0f59c75832b7832b7e631e1192d1e64019039",
-    "uniswap": "https://app.uniswap.org/swap?outputCurrency=0xcec185eb182c47d1ba1efc84e6959e18cd620be4&chain=robinhood"
-   }
-  },
-  {
-   "ts": 1797811270,
-   "tier": "ignore",
-   "stage": "FRESH",
-   "score": 0.0,
-   "symbol": "FETISH",
-   "name": "guy with a fetish",
-   "pool": "0x6df7b4c9317ba6d3647339327e854d2f44c513e728f69d0944e85c1f4297e781",
-   "token": "0xa165055b150e977b4b096e1a0f2b1f2e3772945c",
-   "dex": "pons-v3",
-   "quote": "WETH",
-   "quote_address": "0x0000000000000000000000000000000000000000",
-   "quote_identity_verified": false,
-   "pool_kind": "singleton_pool_id",
-   "observed_at": "2026-12-21T00:00:29.085274+00:00",
-   "discovery_sources": [
-    "tracked"
-   ],
-   "segment": "active_or_tracked",
-   "token_age_min": null,
-   "vol_m5_usd": 0.0,
-   "capacity_proxy_usd": 0.0,
-   "capacity_basis": "trailing_5m_average_volume_not_executable_quote",
-   "score_parts": {
-    "turnover": 0.0,
-    "buy_pressure": 0.0,
-    "buyers": 0,
-    "acceleration": 0.0,
-    "price": 0.0,
-    "narrative": 0.0,
-    "freshness": 0.0
-   },
-   "liquidity_usd": 2633.74,
-   "fdv_usd": 2521.28,
-   "vol_h1_usd": 0.0,
-   "price_usd": 2.521283923e-06,
-   "price_change_h1": 0.0,
-   "age_min": 4507.6,
-   "buys_h1": 0,
-   "sells_h1": 0,
-   "buyers_h1": 0,
-   "signals": [],
-   "warnings": [
-    "pool custody/holder checks unsupported — risk unverified",
-    "capacity proxy $0/min < $100 size (5m average, no fill guarantee)"
-   ],
-   "forensic": {
-    "stage": "FRESH",
-    "graduation_score": 0.0,
-    "depth_usd": 2633.74,
-    "material_pools": 0,
-    "used_as_quote": false,
-    "top_holder_pct": null,
-    "rug_scanned": false,
-    "rug_flags": [],
-    "risk_status": "unsupported_pool_identity",
-    "depth_basis": "aggregate_pool_tvl_not_executable_depth",
-    "stage_basis": "market_maturity_heuristic_not_protocol_graduation"
-   },
-   "transition": {
-    "kind": "downgrade",
-    "from": "FRESH",
-    "to": "FRESH"
-   },
-   "links": {
-    "dexscreener": "https://dexscreener.com/robinhood/0x6df7b4c9317ba6d3647339327e854d2f44c513e728f69d0944e85c1f4297e781",
-    "geckoterminal": "https://www.geckoterminal.com/robinhood/pools/0x6df7b4c9317ba6d3647339327e854d2f44c513e728f69d0944e85c1f4297e781",
-    "uniswap": "https://app.uniswap.org/swap?outputCurrency=0xa165055b150e977b4b096e1a0f2b1f2e3772945c&chain=robinhood"
    }
   }
  ]
